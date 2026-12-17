@@ -29,23 +29,26 @@
       let lastPressed = true;
       let idx = 0;
 
+      function preload() {
+        img0 = loadImage("img/0.jpg");
+        img1 = loadImage("img/1.jpg");
+        img2 = loadImage("img/2.jpg");
+        img3 = loadImage("img/3.jpg");
+        img4 = loadImage("img/4.jpg");
+        img5 = loadImage("img/5.jpg");
+        img6 = loadImage("img/6.jpg");
+        img7 = loadImage("img/7.jpg");
+        img8 = loadImage("img/8.jpg");
+        img9 = loadImage("img/9.jpg");
+        img10 = loadImage("img/10.jpg");
+        img11 = loadImage("img/11.jpg");
+      }
+
       function setup() {
         createCanvas(640, 360);
         textAlign(CENTER, CENTER);
         textSize(20);
         textFont("Courier New");
-        img0 = loadImage("https://s2.loli.net/2023/04/19/OmiFdn5cgKY6IMV.jpg");
-        img1 = loadImage("https://s2.loli.net/2023/04/19/7Q6xyflcFsqjBnN.jpg");
-        img2 = loadImage("https://s2.loli.net/2023/04/19/SKd3vsu5HD9Vilo.jpg");
-        img3 = loadImage("https://s2.loli.net/2023/04/19/59X4TFqnwKMkCVD.jpg");
-        img4 = loadImage("https://s2.loli.net/2023/04/19/Sau2nMclodVv8xY.jpg");
-        img5 = loadImage("https://s2.loli.net/2023/04/19/1zrSnuG7wUVD2OW.jpg");
-        img6 = loadImage("https://s2.loli.net/2023/04/19/gnSxvDwkMUTEOCl.jpg");
-        img7 = loadImage("https://s2.loli.net/2023/04/20/a54G9VDpJSXx2zd.jpg");
-        img8 = loadImage("https://s2.loli.net/2023/04/20/uZ2o4RQ1xUfpOkz.jpg");
-        img9 = loadImage("https://s2.loli.net/2023/04/20/fGUkEeygAIsDci9.jpg");
-        img10 = loadImage("https://s2.loli.net/2023/04/20/X3WFogOfy7UhPJR.jpg");
-        img11 = loadImage("https://s2.loli.net/2023/04/20/i5UtqMNGO2fn6u1.jpg");
         images = [
           img0,
           img1,
